@@ -1,21 +1,38 @@
-Welcome to the Sistema-Parqueadero wiki!
+> # Sistema de Parqueo
 
-## Descripción General de Módulos 
-***
-**_Gestión de Información:_** Son los conductores los que deben estar informados por ello se les generará diferentes registros de la disponibilidad de los parqueaderos. Para ello no debe existir algún registro del conductor.
+####  Integrantes: 
 
-**_Gestión del parqueadero:_** Es el administrador del parqueo, quien podrá gestionar: la cuenta del parqueadero (crear cuenta), los espacios de parqueo, la gestión de alquiler de espacios, entre otras gestiones como los servicios adicionales que ofrece el parqueadero.
+* Erika Tatiana Vásquez Tapia. 
 
-_**Gestión de cobro:**_ Son las diferentes formas de pago para el que reserva el espacio del parqueadero, tales como: efectivo, tarjeta de crédito, tarjeta de débito y por tarjetas recargables.
+* Karen Isabel Torres Zhapa.
 
-## Requisitos funcionales
-
-### Módulo: Gestión de información 
 
 ***
 
-FR-001 El conductor podrá consultar la disponibilidad de los parqueaderos
 
+###  Descripción General de Módulos 
+
+***
+
+
+**_1. Gestión de Información:_** Son los conductores los que deben estar informados por ello se les generará diferentes registros de la disponibilidad de los parqueaderos. Para ello no debe existir algún registro del conductor.
+
+**_2. Gestión del parqueadero:_** Es el administrador del parqueo, quien podrá gestionar: la cuenta del parqueadero (crear cuenta), los espacios de parqueo, la gestión de alquiler de espacios, entre otras gestiones como los servicios adicionales que ofrece el parqueadero.
+
+_**3. Gestión de cobro:**_ Son las diferentes formas de pago para el que reserva el espacio del parqueadero, tales como: efectivo, tarjeta de crédito, tarjeta de débito y por tarjetas recargables.
+
+
+***
+
+###  Requisitos funcionales
+
+
+***
+
+###  `Módulo: Gestión de información` 
+
+***
+_FR-001 El conductor podrá consultar la disponibilidad de los parqueaderos_
 
 **Id. Requerimiento:** FR-001
 
@@ -26,9 +43,7 @@ FR-001 El conductor podrá consultar la disponibilidad de los parqueaderos
 **Salidas:** Todos los parqueaderos disponibles.
 
 ***
-
-
-FR-002 El conductor podrá consultar el tiempo de espacios disponibles
+_FR-002 El conductor podrá consultar el tiempo de espacios disponibles_
 
 **Id. Requerimiento:** FR-002
 
@@ -40,7 +55,7 @@ FR-002 El conductor podrá consultar el tiempo de espacios disponibles
 
 ***
 
-FR-003 El conductor podrá consultar el tiempo de espacios no disponibles
+_FR-003 El conductor podrá consultar el tiempo de espacios no disponibles_
 
 **Id. Requerimiento:** FR-003 
 
@@ -51,7 +66,7 @@ FR-003 El conductor podrá consultar el tiempo de espacios no disponibles
 **Salidas:** Informe de tiempo de espacios no disponibles
 
 ***
-FR-004 El conductor podrá crear reserva de espacio en un parqueadero
+_FR-004 El conductor podrá crear reserva de espacio en un parqueadero_
 
 **Id. Requerimiento:** FR-004
 
@@ -62,28 +77,29 @@ FR-004 El conductor podrá crear reserva de espacio en un parqueadero
 **Salidas:** Reserva de espacio creada, estado del parqueo (disponible/no disponible).
 
 ***
-FR-005 El conductor podrá modificar reserva 
+_FR-005 El conductor podrá modificar reserva_ 
 
 **Id. Requerimiento:** FR-005
 
 **Descripción:** Es el proceso que debe realizar el conductor, para poder modificar cualquier atributo de la reserva.
 
-**Entradas: ** Datos de la reserva a modificar
+**Entradas:** Datos de la reserva a modificar
 
-**Salidas: ** Datos de reserva actualizados en la BD
+**Salidas:** Datos de reserva actualizados en la BD
 
 ***
-FR-006 El conductor podrá eliminar reserva
+_FR-006 El conductor podrá eliminar reserva_
 
 **Id. Requerimiento:** FR-006
 
-**Descripción: ** Es el proceso que debe realizar el conductor, para poder eliminar la reserva creada.
+**Descripción:** Es el proceso que debe realizar el conductor, para poder eliminar la reserva creada.
 
 **Entradas:** Reserva a eliminar
+
 **Salidas:** Reserva eliminada de la BD
 
 ***
-FR-007 El conductor podrá visualizar la reserva realizada
+_FR-007 El conductor podrá visualizar la reserva realizada_
 
 **Id. Requerimiento:** FR-007
 
@@ -91,12 +107,12 @@ FR-007 El conductor podrá visualizar la reserva realizada
 
 **Entradas:** El conductor debe crear reserva
 
-**Salidas: **Visualización de la reserva 
+**Salidas:** Visualización de la reserva 
 
 ***
-FR-008 El conductor podrá ingresar el código de la tarjeta 
+_FR-008 El conductor podrá ingresar el código de la tarjeta_ 
 
-**Id. Requerimiento: ** FR-008
+**Id. Requerimiento:** FR-008
 
 **Descripción:** Es el proceso que debe realizar el conductor o la persona que cuente con una tarjeta, con la cual se podrá realizar diferentes actividades de la tarjeta.
 
@@ -105,18 +121,18 @@ FR-008 El conductor podrá ingresar el código de la tarjeta
 **Salidas:** Visualizar estado, visualizar saldo de la tarjeta
 
 ***
-FR-009 Cuando el conductor ingrese el código de la tarjeta, el sistema le permitirá visualizar el estado de la tarjeta.
+_FR-009 Cuando el conductor ingrese el código de la tarjeta, el sistema le permitirá visualizar el estado de la tarjeta._
 
 **Id. Requerimiento:** FR-009
 
-**Descripción: ** Es el proceso que debe realizar el conductor o la persona que cuente con una tarjeta, para poder visualizar el estado (activo/inactivo) en el que se encuentra la tarjeta. 
+**Descripción:** Es el proceso que debe realizar el conductor o la persona que cuente con una tarjeta, para poder visualizar el estado (activo/inactivo) en el que se encuentra la tarjeta. 
 
-**Entradas: ** Código de tarjeta ingresado
+**Entradas:** Código de tarjeta ingresado
 
 **Salidas:** Visualizar estado de la tarjeta (activo/inactivo)
 
 ***
-FR-010 Cuando el conductor ingrese el código de la tarjeta, el sistema le permitirá visualizar el saldo de la tarjeta
+_FR-010 Cuando el conductor ingrese el código de la tarjeta, el sistema le permitirá visualizar el saldo de la tarjeta_
 
 **Id. Requerimiento:** FR-010
 
@@ -127,7 +143,7 @@ FR-010 Cuando el conductor ingrese el código de la tarjeta, el sistema le permi
 **Salidas:** Visualizar saldo de la tarjeta
 
 ***
-FR-011 El conductor podrá recargar la tarjeta 
+_FR-011 El conductor podrá recargar la tarjeta_ 
 
 **Id. Requerimiento:** FR-011
 
@@ -139,9 +155,9 @@ FR-011 El conductor podrá recargar la tarjeta
 
 ***
 
-FR-012 El conductor podrá bloquear la tarjeta 
+_FR-012 El conductor podrá bloquear la tarjeta_ 
 
-**Id. Requerimiento: ** FR-012
+**Id. Requerimiento:** FR-012
 
 **Descripción:** Es el proceso que debe realizar el conductor o la persona que cuente con una tarjeta, si la tarjeta ha sido robada o perdida, el responsable de la tarjeta puede bloquearla, pasando a un estado de bloqueo.
 
@@ -150,13 +166,13 @@ FR-012 El conductor podrá bloquear la tarjeta
 **Salidas:** Bloqueo de tarjeta
 
 ***
-### Módulo: Gestión de parqueadero
+### `Módulo: Gestión de parqueadero`
 
 ***
 
- FR-013 El administrador deberá crear una cuenta de parqueo.
+ _FR-013 El administrador deberá crear una cuenta de parqueo._
 
-**Id. Requerimiento**: FR-013
+**Id. Requerimiento:** FR-013
 
 **Descripción:** Es el proceso que debe realizar el administrador, para poder gestionar espacios de parqueo, gestionar el alquiler de espacio de parqueo y gestionar servicios varios. 
 
@@ -166,7 +182,7 @@ FR-012 El conductor podrá bloquear la tarjeta
 
 ***
 
-FR-014 El administrador podrá loguearse para poder acceder al sistema. 
+_FR-014 El administrador podrá loguearse para poder acceder al sistema._ 
 
 **Id. Requerimiento:** FR-014
 
@@ -178,7 +194,7 @@ FR-014 El administrador podrá loguearse para poder acceder al sistema.
 
 ***
 
-FR-015 Cuando el administrador esté logueado, el sistema le permitirá crear nuevos espacios de parqueo. 
+_FR-015 Cuando el administrador esté logueado, el sistema le permitirá crear nuevos espacios de parqueo._ 
 
 **Id. Requerimiento:** FR-015
 
@@ -189,7 +205,7 @@ FR-015 Cuando el administrador esté logueado, el sistema le permitirá crear nu
 **Salidas:** Espacio de parqueo creado exitosamente y guardado en la BD. 
 
 ***
-FR-016 Cuando el administrador esté logueado, el sistema le permitirá visualizar los espacios de parqueo existentes. 
+_FR-016 Cuando el administrador esté logueado, el sistema le permitirá visualizar los espacios de parqueo existentes._ 
 
 **Id. Requerimiento:** FR-016
 
@@ -200,8 +216,7 @@ FR-016 Cuando el administrador esté logueado, el sistema le permitirá visualiz
 **Salidas:** Visualizar espacios de parqueo. 
 
 ***
-
-FR-017 Cuando el administrador esté logueado, el sistema le permitirá modificar los espacios de parqueo existentes. 
+_FR-017 Cuando el administrador esté logueado, el sistema le permitirá modificar los espacios de parqueo existentes._
 
 **Id. Requerimiento:** FR-017
 
@@ -212,7 +227,7 @@ FR-017 Cuando el administrador esté logueado, el sistema le permitirá modifica
 **Salidas:** Datos del espacio de parqueo actualizados en la BD. 
 
 ***
-FR-018 Cuando el administrador esté logueado, el sistema le permitirá eliminar los espacios de parqueo existentes. 
+_FR-018 Cuando el administrador esté logueado, el sistema le permitirá eliminar los espacios de parqueo existentes._
 
 **Id. Requerimiento:** FR-018
 
@@ -223,7 +238,7 @@ FR-018 Cuando el administrador esté logueado, el sistema le permitirá eliminar
 **Salidas:** Eliminación del espacio de parqueo de la BD. 
 
 ***
-FR-019 Cuando el administrador esté logueado, el sistema le permitirá alquilar los espacios de parqueo existentes. 
+_FR-019 Cuando el administrador esté logueado, el sistema le permitirá alquilar los espacios de parqueo existentes._
 
 **Id. Requerimiento:** FR-019
 
@@ -234,7 +249,7 @@ FR-019 Cuando el administrador esté logueado, el sistema le permitirá alquilar
 **Salidas:** Espacio de parqueo alquilado y cambio de estado del espacio de parqueo. 
 
 ***
-FR-020 Cuando el administrador esté logueado, el sistema le permitirá calcular el costo total del alquiler de un espacio de parqueo existentes. 
+_FR-020 Cuando el administrador esté logueado, el sistema le permitirá calcular el costo total del alquiler de un espacio de parqueo existentes._
 
 **Id. Requerimiento:** FR-020
 
@@ -245,6 +260,68 @@ FR-020 Cuando el administrador esté logueado, el sistema le permitirá calcular
 **Salidas:** Valor total a cancelar, cambio de estado del espacio de parqueo. (datos actualizados en la BD) 
 
 ***
+
+_FR-021 Cuando el administrador esté logueado, el sistema le permitirá actualizar el estado de los espacios de parqueo existentes._
+
+**Id. Requerimiento:** FR-021
+
+**Descripción:** Es el proceso que debe realizar el administrador para poder actualizar el estado de los espacios de parqueo, en caso de que estos no estén disponibles por cualquier motivo.  
+
+**Entradas:** Solicitud de cambio de estado del espacio de parqueo.
+
+**Salidas:** Cambio de estado de parqueo. (datos actualizados en la BD)
+
+***
+_FR-022 Cuando el administrador esté logueado, el sistema le permitirá crear servicios adicionales en su parqueadero._ 
+
+**Id. Requerimiento:** FR-022
+
+**Descripción:** Es el proceso que debe realizar el administrador para poder crear servicios adicionales, en caso que desee ofrecer servicios extras a sus cliente
+
+**Entradas:** Información del nuevo servicio (nombre del servicio, detalle, costo, descuento).
+
+**Salidas:** Nuevo servicio creado correctamente y almacenado en la BD. 
+
+***
+_FR-023 Cuando el administrador esté logueado, el sistema le permitirá modificar los servicios adicionales de su parqueadero._
+
+**Id. Requerimiento:** FR-023
+
+**Descripción:** Es el proceso que debe realizar el administrador para poder modificar la información de los servicios adicionales que ofrece a sus clientes.
+
+**Entradas:** Información del servicio adicional a modificar. 
+
+**Salidas:** Información actualizada correctamente y almacenada en la BD. 
+
+***
+_FR-024 Cuando el administrador esté logueado, el sistema le permitirá visualizar los servicios adicionales de su parqueadero._
+
+Id. Requerimiento	FR-024
+Descripción	Es el proceso que debe realizar el administrador para poder visualizar los servicios adicionales que ofrece a sus clientes.
+Entradas	Solicitud de visualizar servicios adicionales.
+Salidas	Visualización de servicios adicionales. 
+
+***
+_FR-025 Cuando el administrador esté logueado, el sistema le permitirá eliminar los servicios adicionales de su parqueadero._
+
+Id. Requerimiento	FR-025
+Descripción	Es el proceso que debe realizar el administrador para poder eliminar los servicios adicionales que ofrece a sus clientes.  
+Entradas	Solicitud de eliminación de servicio adicional. 
+Salidas	Eliminación del servicio adicional de la BD. 
+
+***
+### `Módulo: Gestión de cobro` 
+***
+_FR-020 El administrador de parqueo podrá gestionar cobro_
+
+
+**Id. Requerimiento:** FR-012
+
+**Descripción:** Es el proceso que debe realizar el administrador de parqueo, existen diferentes formas de cobro, entre estas: efectivo, tarjetas de crédito, tarjetas de débito y tarjetas recargables.
+
+**Entradas:** Forma de pago
+
+**Salidas:** Cobro de reserva
 
 
 
