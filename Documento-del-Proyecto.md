@@ -25,18 +25,69 @@ Como se refleja en la Figura es el diagrama de casos de uso realizado en UML, en
 ## Vista Lógica 
 
 En esta vista se proporciona la descomposición del sistema en una serie de abstracciones, tomadas del dominio del problema en forma de objetos o clases. Aquí se aplican los principios de abstracción, encapsulamiento y herencia. 
-Diagrama de Clases 
+
+## Diagrama de Clases 
 
 En este diagrama hemos descompuesto en Entidades y los Casos de uso, lo cuales estan relacionados, en las clases incluimos los atributos y metodos correspondientes. En los casos de uso definimos los que se ha implementado, como son: Inicial Sesión y Crear Cuenta, Crear Espacio, Eliminar Espacio, Modificar Espacio, Visualizar Espacio.
 
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Logical%20View.jpg)
 
 En la Figura 3 ya se puede identificar los patrones de diseño que hemos considerado importantes debido a sus características, tales como: 
 Patrón Estructural 
 Decorador: permite extender funcionalidades, si se realiza el alquiler de un espacio va a ser un precio fijo, pero si se le agrega un servicio adicional el precio del alquiler varia.
-Patrón de Comportamiento 
+### Patrón de Comportamiento 
+Iterator: este permite acceder a los elementos de una colección.  En este caso los estacionamientos y servicios. Este algoritmo permite acceder a los contenidos de los objetos incluidos sin exponer su estructura.
+Patrón Creacional
+Factory Method: permite que las subclases decidan qué clase del método aplicar. En este caso, existen múltiples formas de pago, es por ello que el uso de este patrón para facilitar la implementación de cualquier mecanismo de pago.  
 
+## Diagrama de Secuencia
 
+En esta vista se trata de representar una sucesión de interacciones entre las clases o instancia de objetos. En las siguientes Figuras 4, 5, 6, 7, 8 se ilustra el procesamiento descrito en los escenarios de algunos casos de uso.
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearCuenta.jpg
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearEspacios.jpg
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceModificarEspacio.jpg
+## Vista de Despliegue
 
+En esta vista se muestra el sistema desde la perspectiva del programador, mostrando como esta dividido el sistema en componentes y las dependencias que hay entre los mismos.
+Diagrama de Componentes
 
+Aquí se presenta como un sistema de software ya dividido en componentes, demostrando las dependencias entre estos. 
+Aquí se utilizo los principios de componentes: para los componentes de cohesión y acoplamiento de componentes: 
+•	Principio de reutilización común: asegurar que las clases de un componente son inseparables. Además, ayuda a no depender de clases que no se utilice.
+•	Principio de dependencias estables: evaluar métricas de estabilidad. Fan-in / Fan-out.
+•	Principio de estación estable: evaluar medidas de atracción.
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Development%20View.jpg
 
+Luego de terminar con el diagrama, se evalúa las métricas de abstracción y la inestabilidad obtenidas en cada componente.
+Para sacar la abstracción, se utiliza la siguiente ecuación: 
+A=  Na/Nc
+Na: El número de clases abstractas dentro del componente
+Nc: El número de clases dentro del componente
+Para sacar la inestabilidad, se utiliza la siguiente ecuación: 
+I=  Ce/(Ca+Ce)
+De acuerdo con las ecuaciones, obtuvimos como resultado lo siguiente: 
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Tabla.PNG
+Por lo tanto, se puede observar que cada uno de los componentes está dentro del rango [0, 1] de estabilidad y de abstracción. 
+## Vista de Procesos
+En esta vista se muestran los procesos que hay en el sistema y la forma en que se comunican estos procesos es decir representa desde la perspectiva de integrador de sistema, el flujo de trabajo. 
+## Diagrama de Actividad
+
+En la Figura 9 se ilustra el flujo de trabajo que tiene Crear Cuenta y Crear Espacios, estas se encuentran en el diagrama de casos de uso definidas anteriormente.
+
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityCrearCuenta.jpg
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityEspacio.jpg
+
+# Vista Física 
+
+En esta vista se muestra los componentes físicos del sistema, así como las conexiones entre los componentes que forman parte de la solución (incluyendo los servicios).
+## Diagrama de Despliegue 
+
+En este diagrama se ha identificado un principio de dependencias acíclicas, que trata de dividir el entorno en componentes liberables, permite convertir los componentes en unidades de trabajo que pueden ser desarrolladas por un grupo de desarrolladores. Cuando el componente funcione se lo libera para que otros puedan utilizarlo.
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Physical%20View.jpg
+
+# Modelo de base de datos
+
+Este modelo  representa las entidades utilizadas para la implementacion de Crear Cuenta y de Crear Estacionamiento, se incluye las relaciones y las limitaciones que se determinan como se almacenan los datos.
+
+https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/MOdelo%20de%20datos.PNG
 
