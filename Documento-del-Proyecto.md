@@ -1,9 +1,14 @@
 # Introducción
 En el presente documento se especifica la arquitectura de manera organizada para el desarrollo de un Sistema de parqueadero, con el uso de multiples vistas. 
+
 •	La vista lógica describe el modelo de objetos del diseño cuando se usa un método de diseño orientado a objetos. Para diseñar una aplicación muy orientada a los datos, se puede usar un enfoque alternativo para desarrollar algún otro tipo de vista lógica, tal como diagramas de entidad-relación. 
+
 •	La vista de procesos describe los aspectos de concurrencia y sincronización del diseño. 
+
 •	La vista física describe el mapeo del software en el hardware y refleja los aspectos de distribución.
+
 •	La vista de desarrollo describe la organización estática del software en su ambiente de desarrollo
+
 Para cada vista se define un conjunto de elementos (componentes, contenedores y conectores), la forma y los patrones con que trabajan.
 Al proporcionar esta arquitectura se puede dar una futura solución para implementar, consiguiendo asi resolver el problema de los parqueaderos.
 # Problemática
