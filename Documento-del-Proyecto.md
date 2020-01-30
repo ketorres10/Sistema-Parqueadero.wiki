@@ -21,6 +21,20 @@ En esta vista se va a representar los casos de uso y va a tener la función de u
 ## Diagrama de Casos de Uso
 
 Como se refleja en la Figura es el diagrama de casos de uso realizado en UML, en el cual se muestra a manera general la vista del sistema de parqueadero, definido desde la perspectiva del usuario.
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Scenarios.png)
+## Vista Lógica 
+
+En esta vista se proporciona la descomposición del sistema en una serie de abstracciones, tomadas del dominio del problema en forma de objetos o clases. Aquí se aplican los principios de abstracción, encapsulamiento y herencia. 
+Diagrama de Clases 
+
+En este diagrama hemos descompuesto en Entidades y los Casos de uso, lo cuales estan relacionados, en las clases incluimos los atributos y metodos correspondientes. En los casos de uso definimos los que se ha implementado, como son: Inicial Sesión y Crear Cuenta, Crear Espacio, Eliminar Espacio, Modificar Espacio, Visualizar Espacio.
+
+
+En la Figura 3 ya se puede identificar los patrones de diseño que hemos considerado importantes debido a sus características, tales como: 
+Patrón Estructural 
+Decorador: permite extender funcionalidades, si se realiza el alquiler de un espacio va a ser un precio fijo, pero si se le agrega un servicio adicional el precio del alquiler varia.
+Patrón de Comportamiento 
+
 
 
 
