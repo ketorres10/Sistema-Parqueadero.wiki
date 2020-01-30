@@ -35,16 +35,17 @@ En esta vista se proporciona la descomposición del sistema en una serie de abst
 
 ## Diagrama de Clases 
 
-En este diagrama hemos descompuesto en Entidades y los Casos de uso, lo cuales estan relacionados, en las clases incluimos los atributos y metodos correspondientes. En los casos de uso definimos los que se ha implementado, como son: Inicial Sesión y Crear Cuenta, Crear Espacio, Eliminar Espacio, Modificar Espacio, Visualizar Espacio.
+En este diagrama hemos descompuesto en Entidades y los Casos de uso, lo cuales estan relacionados, en las clases incluimos los atributos y métodos correspondientes. En los casos de uso definimos los que se ha implementado, como son: Inicial Sesión y Crear Cuenta.
 
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Logical%20View.jpg)
 
 En la Figura 3 ya se puede identificar los patrones de diseño que hemos considerado importantes debido a sus características, tales como: 
-Patrón Estructural 
+
+### Patrón Estructural 
 Decorador: permite extender funcionalidades, si se realiza el alquiler de un espacio va a ser un precio fijo, pero si se le agrega un servicio adicional el precio del alquiler varia.
 ### Patrón de Comportamiento 
 Iterator: este permite acceder a los elementos de una colección.  En este caso los estacionamientos y servicios. Este algoritmo permite acceder a los contenidos de los objetos incluidos sin exponer su estructura.
-Patrón Creacional
+### Patrón Creacional
 Factory Method: permite que las subclases decidan qué clase del método aplicar. En este caso, existen múltiples formas de pago, es por ello que el uso de este patrón para facilitar la implementación de cualquier mecanismo de pago.  
 
 ## Diagrama de Secuencia
@@ -66,8 +67,11 @@ Diagrama de Componentes
 
 Aquí se presenta como un sistema de software ya dividido en componentes, demostrando las dependencias entre estos. 
 Aquí se utilizo los principios de componentes: para los componentes de cohesión y acoplamiento de componentes: 
+
 •	Principio de reutilización común: asegurar que las clases de un componente son inseparables. Además, ayuda a no depender de clases que no se utilice.
+
 •	Principio de dependencias estables: evaluar métricas de estabilidad. Fan-in / Fan-out.
+
 •	Principio de estación estable: evaluar medidas de atracción.
 
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Development%20View.jpg)
@@ -75,11 +79,15 @@ Aquí se utilizo los principios de componentes: para los componentes de cohesió
 
 Luego de terminar con el diagrama, se evalúa las métricas de abstracción y la inestabilidad obtenidas en cada componente.
 Para sacar la abstracción, se utiliza la siguiente ecuación: 
-A=  Na/Nc
+
+_A=  Na/Nc_
+
 Na: El número de clases abstractas dentro del componente
 Nc: El número de clases dentro del componente
 Para sacar la inestabilidad, se utiliza la siguiente ecuación: 
-I=  Ce/(Ca+Ce)
+
+_I=  Ce/(Ca+Ce)_
+
 De acuerdo con las ecuaciones, obtuvimos como resultado lo siguiente: 
 
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Tabla.PNG) 
