@@ -23,6 +23,7 @@ En esta vista se va a representar los casos de uso y va a tener la función de u
 Como se refleja en la Figura es el diagrama de casos de uso realizado en UML, en el cual se muestra a manera general la vista del sistema de parqueadero, definido desde la perspectiva del usuario.
 
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Scenarios.png)
+
 ## Vista Lógica 
 
 En esta vista se proporciona la descomposición del sistema en una serie de abstracciones, tomadas del dominio del problema en forma de objetos o clases. Aquí se aplican los principios de abstracción, encapsulamiento y herencia. 
@@ -47,7 +48,9 @@ En esta vista se trata de representar una sucesión de interacciones entre las c
 
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearCuenta.jpg)
 
+
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearEspacios.jpg)
+
 
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceModificarEspacio.jpg)
 
@@ -84,6 +87,7 @@ En esta vista se muestran los procesos que hay en el sistema y la forma en que s
 En la Figura 9 se ilustra el flujo de trabajo que tiene Crear Cuenta y Crear Espacios, estas se encuentran en el diagrama de casos de uso definidas anteriormente.
 
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityCrearCuenta.jpg)
+
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityEspacio.jpg)
 
 # Vista Física 
