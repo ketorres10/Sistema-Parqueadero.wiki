@@ -45,11 +45,11 @@ Factory Method: permite que las subclases decidan qué clase del método aplicar
 
 En esta vista se trata de representar una sucesión de interacciones entre las clases o instancia de objetos. En las siguientes Figuras 4, 5, 6, 7, 8 se ilustra el procesamiento descrito en los escenarios de algunos casos de uso.
 
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearCuenta.jpg
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearCuenta.jpg)
 
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearEspacios.jpg
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearEspacios.jpg)
 
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceModificarEspacio.jpg
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceModificarEspacio.jpg)
 
 ## Vista de Despliegue
 
@@ -62,7 +62,7 @@ Aquí se utilizo los principios de componentes: para los componentes de cohesió
 •	Principio de dependencias estables: evaluar métricas de estabilidad. Fan-in / Fan-out.
 •	Principio de estación estable: evaluar medidas de atracción.
 
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Development%20View.jpg
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Development%20View.jpg)
 
 
 Luego de terminar con el diagrama, se evalúa las métricas de abstracción y la inestabilidad obtenidas en cada componente.
@@ -74,7 +74,8 @@ Para sacar la inestabilidad, se utiliza la siguiente ecuación:
 I=  Ce/(Ca+Ce)
 De acuerdo con las ecuaciones, obtuvimos como resultado lo siguiente: 
 
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Tabla.PNG
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Tabla.PNG) 
+
 Por lo tanto, se puede observar que cada uno de los componentes está dentro del rango [0, 1] de estabilidad y de abstracción. 
 ## Vista de Procesos
 En esta vista se muestran los procesos que hay en el sistema y la forma en que se comunican estos procesos es decir representa desde la perspectiva de integrador de sistema, el flujo de trabajo. 
@@ -82,8 +83,8 @@ En esta vista se muestran los procesos que hay en el sistema y la forma en que s
 
 En la Figura 9 se ilustra el flujo de trabajo que tiene Crear Cuenta y Crear Espacios, estas se encuentran en el diagrama de casos de uso definidas anteriormente.
 
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityCrearCuenta.jpg
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityEspacio.jpg
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityCrearCuenta.jpg)
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/ActivityEspacio.jpg)
 
 # Vista Física 
 
@@ -97,5 +98,5 @@ https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Physical%
 
 Este modelo  representa las entidades utilizadas para la implementacion de Crear Cuenta y de Crear Estacionamiento, se incluye las relaciones y las limitaciones que se determinan como se almacenan los datos.
 
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/MOdelo%20de%20datos.PNG
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/MOdelo%20de%20datos.PNG)
 
