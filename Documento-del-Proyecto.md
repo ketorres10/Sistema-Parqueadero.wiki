@@ -96,7 +96,8 @@ En esta vista se muestra los componentes físicos del sistema, así como las con
 ## Diagrama de Despliegue 
 
 En este diagrama se ha identificado un principio de dependencias acíclicas, que trata de dividir el entorno en componentes liberables, permite convertir los componentes en unidades de trabajo que pueden ser desarrolladas por un grupo de desarrolladores. Cuando el componente funcione se lo libera para que otros puedan utilizarlo.
-https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Physical%20View.jpg
+
+![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Physical%20View.jpg)
 
 # Modelo de base de datos
 
