@@ -21,6 +21,7 @@ En esta vista se va a representar los casos de uso y va a tener la función de u
 ## Diagrama de Casos de Uso
 
 Como se refleja en la Figura es el diagrama de casos de uso realizado en UML, en el cual se muestra a manera general la vista del sistema de parqueadero, definido desde la perspectiva del usuario.
+
 ![](https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Scenarios.png)
 ## Vista Lógica 
 
@@ -43,9 +44,13 @@ Factory Method: permite que las subclases decidan qué clase del método aplicar
 ## Diagrama de Secuencia
 
 En esta vista se trata de representar una sucesión de interacciones entre las clases o instancia de objetos. En las siguientes Figuras 4, 5, 6, 7, 8 se ilustra el procesamiento descrito en los escenarios de algunos casos de uso.
+
 https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearCuenta.jpg
+
 https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceCrearEspacios.jpg
+
 https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/SequenceModificarEspacio.jpg
+
 ## Vista de Despliegue
 
 En esta vista se muestra el sistema desde la perspectiva del programador, mostrando como esta dividido el sistema en componentes y las dependencias que hay entre los mismos.
@@ -56,7 +61,9 @@ Aquí se utilizo los principios de componentes: para los componentes de cohesió
 •	Principio de reutilización común: asegurar que las clases de un componente son inseparables. Además, ayuda a no depender de clases que no se utilice.
 •	Principio de dependencias estables: evaluar métricas de estabilidad. Fan-in / Fan-out.
 •	Principio de estación estable: evaluar medidas de atracción.
+
 https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Development%20View.jpg
+
 
 Luego de terminar con el diagrama, se evalúa las métricas de abstracción y la inestabilidad obtenidas en cada componente.
 Para sacar la abstracción, se utiliza la siguiente ecuación: 
@@ -66,6 +73,7 @@ Nc: El número de clases dentro del componente
 Para sacar la inestabilidad, se utiliza la siguiente ecuación: 
 I=  Ce/(Ca+Ce)
 De acuerdo con las ecuaciones, obtuvimos como resultado lo siguiente: 
+
 https://github.com/ketorres10/Sistema-Parqueadero/blob/master/Imagenes/Tabla.PNG
 Por lo tanto, se puede observar que cada uno de los componentes está dentro del rango [0, 1] de estabilidad y de abstracción. 
 ## Vista de Procesos
